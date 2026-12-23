@@ -1,16 +1,24 @@
-## Hi there 👋
+# Гоманов Александр (StApZzZ)
 
-<!--
-**StApZzZ/StApZzZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Пишу инструменты для работы с сообщениями, автоматизации и диагностики Windows.
+Здесь собраны мои открытые проекты. Выберите задачу, с которой хотите начать.
 
-Here are some ideas to get you started:
+## Разобраться в переписке
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Выжимка](https://github.com/StApZzZ/Summary-bot)** собирает обсуждения в Telegram по темам и даёт ссылки на начало каждого разговора. Перед подключением к группе загляните в раздел о приватности участников.
+- **[Печкин](https://github.com/StApZzZ/pechkin)** собирает из RSS и Telegram выпуск новостей по расписанию.
+
+## Подключить ИИ-ассистента
+
+[Telegram MCP](https://github.com/StApZzZ/telegram-mcp) и [Mattermost MCP](https://github.com/StApZzZ/mattermost-mcp) помогают найти нужный диалог и понять, где ждут ответа. Перед подключением проверьте, какие данные разрешено передавать вашему ассистенту.
+
+## Поработать с Windows
+
+- **[win-debug](https://github.com/StApZzZ/win-debug)** помогает выяснить, что занимает место на диске и какие процессы нагружают компьютер.
+- **[Just Input](https://github.com/StApZzZ/just-input)** набирает текст в активном окне без буфера обмена.
+
+## Провести занятие по ИБ
+
+[**Rick Astley Screen**](https://github.com/StApZzZ/Rick_Astley_Screen) напоминает сотрудникам блокировать компьютер, когда они отходят от стола. Для тренинга страницу и ролик можно разместить во внутренней сети.
+
+Если нашли ошибку, откройте issue в репозитории проекта. Приложите версию программы и шаги для воспроизведения. Уберите из примеров токены, личные данные и рабочую переписку.
